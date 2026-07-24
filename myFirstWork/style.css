@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI',  sans-serif;
+    background: #f0f2f5;
+    display: flex;
+    justify-content:center;
+    padding-top:60px;
+}
+
+.container{
+    background: white;
+    border-radius: 16px;
+    padding: 30px;
+    width: 500px;
+    max-width: 95%;
+    box-shadow: 0 10px 30 px rgba(0, 0 , 0, 0.1);
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1a1a2e;
+}
+
+.todo-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#taskInput{
+    flex: 1;
+    padding: 10px 14px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#taskInput:focus{
+border-color: #6c63ff;
+}
+
+#addBtn{
+    padding: 10px 24px;
+    background: #6c63ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#addBtn:hover {
+    background: #5a52d5;
+}
+
+.filter {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.filter-btn {
+padding: 6px 16px;
+background: #f0f2f5;
+border: none;
+border-radius: 20px;
+cursor: pointer;
+font-size: 14px;
+transition: 0.3s;
+}
+
+.filter-btn.active {
+    background: #6c63ff;
+    color: white;
+}
+
+.filter-btn:hover{
+    background: #ddd;
+}
+
+.filter-btn.active:hover {
+    background: #5a52d5;
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 16px;
+}
+
+#taskList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    background: #fff9c4;
+    border-left: 5px solid #f9a825;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+
+#taskList li.completed {
+    background: #c8e6c9;
+    border-left-color: #2e7d32;
+    opacity: 0.85;
+}
+
+#taskList li .task-text {
+flex: 1;
+cursor: pointer;
+padding: 4px 8px;
+border-radius: 4px;
+transition: 0.3s;
+font-size: 16px;
+}
+
+#taskList li .task-text:hover {
+    background: rgba(0,0, 0, 0.05);
+}
+#taskList li.completed .task-text{
+    text-decoration: line-through;
+    color: #2e7d32;
+}
+
+#taskList li .done-btn {
+    padding: 4px 12px;
+    background: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    margin-right: 6px;
+    transition: 0.3s;
+}
+
+#taskList li .done-btn:hover{
+    background: #388e3c;
+}
+
+#taskList li .delete-btn{
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 4px 10px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#taskList li .delete-btn:hover{
+    background: #e55a5a;
+}
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+    border-top: 1px solid #eee;
+    font-size: 14px;
+    color: #555;
+}
+
+#clearBtn {
+    padding: 6px 16px;
+    background: #ff6b6b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#clearBtn:hover{
+    background: #e55a5a;
+}

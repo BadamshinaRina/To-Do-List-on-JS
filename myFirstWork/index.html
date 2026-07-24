@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Менеджер задач</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Мои задачи</h1>
+         <div class="todo-form">
+            <input type="text" id="taskInput" placeholder="Что нужно сделать?">
+            <button id="addBtn">Добавить</button>
+        </div>
+        <div class="filter">
+            <button class="filter-btn active" data-filter="all">Все</button>
+            <button class="filter-btn active" data-filter="active">Активные</button>
+            <button class="filter-btn active" data-filter="completed">Выполненные</button>
+        </div>
+        <ul id="taskList"></ul>
+        <div class="footer">
+            <span id="taskCounter">Осталось задач: 0</span>
+            <button id="clearBtn">Очистить выполненные</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+      
+</body>
+</html>
